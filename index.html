@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Sunnah Meal - Recipe Search</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Sunnah Meal 🌙</h1>
+            <nav>
+                <button onclick="window.location.href='index.html'">Recipe Search</button>
+                <button onclick="window.location.href='mealplan.html'">Weekly Meal Plan</button>
+            </nav>
+        </header>
+        
+        <main>
+            <div class="info-card health-benefit-card">
+                <h3> Health Benefit Spotlight: Habbatus Sauda (Black Seed)</h3>
+                <p>The Prophet said: "Use this Black Seed. It is a cure for all diseases except death."</p>
+                <p class="small-note">Key Benefit: Anti-inflammatory properties and high in antioxidants, supporting immune health.</p>
+            </div>
+            
+            <h2>Search Recipes by Sunnah Ingredient</h2>
+            
+            <div class="search-form">
+                <input type="text" id="ingredient-input" placeholder="e.g., dates, honey, olive oil">
+                <button onclick="searchRecipes()">Search</button>
+            </div>
+
+            <div id="recipe-results" class="results-grid">
+                <p>Enter an ingredient and click 'Search' to find recipes.</p>
+            </div>
+        </main>
+    </div>
+
+    <script src="renderer.js"></script>
+</body>
+</html>

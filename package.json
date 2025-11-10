@@ -1,0 +1,14 @@
+{
+  "name": "sunnah-meal",
+  "version": "1.0.0",
+  "description": "Sunnah Meal - Electron app using Spoonacular API and JSON CRUD",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^26.0.0"
+  },
+  "author": "Your Name",
+  "license": "MIT"
+}

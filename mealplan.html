@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Sunnah Meal - Weekly Meal Plan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Sunnah Meal 🌙</h1>
+            <nav>
+                <button onclick="window.location.href='index.html'">Recipe Search</button>
+                <button onclick="window.location.href='mealplan.html'">Weekly Meal Plan</button>
+            </nav>
+        </header>
+
+        <main class="mealplan-layout">
+            
+            <div class="plan-section">
+                <h2>My Weekly Meal Plan</h2>
+                <ul id="meal-plan-list" class="plan-list">
+                    </ul>
+            </div>
+            
+            <div class="sidebar-section">
+                <div class="shopping-list-card">
+                    <h3>🛒 Ingredients Needed</h3>
+                    <p class="small-note">List of missing ingredients for your planned meals.</p>
+                    <ul id="ingredients-needed-list" class="ingredient-list">
+                        <li>No planned meals yet.</li>
+                    </ul>
+                    <button onclick="clearShoppingList()" class="clear-button">Clear List</button>
+                </div>
+            </div>
+
+            <div id="update-form-container" class="modal" style="display:none;">
+                <div class="modal-content">
+                    <h3>Edit Meal Plan Entry</h3>
+                    <input type="hidden" id="edit-id">
+
+                    <label for="edit-day">Meal Day:</label>
+                    <select id="edit-day">
+                        <option value="Monday">Monday</option>
+                        <option value="Tuesday">Tuesday</option>
+                        <option value="Wednesday">Wednesday</option>
+                        <option value="Thursday">Thursday</option>
+                        <option value="Friday">Friday</option>
+                        <option value="Saturday">Saturday</option>
+                        <option value="Sunday">Sunday</option>
+                        <option value="Not Assigned">Not Assigned</option>
+                    </select>
+                    
+                    <label for="edit-notes">Notes/Summary:</label>
+                    <textarea id="edit-notes" rows="3"></textarea>
+                    
+                    <button onclick="saveMealPlanEntry()">Save Changes</button>
+                    <button onclick="document.getElementById('update-form-container').style.display='none'">Cancel</button>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="renderer.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            displayMealPlan();
+            displayIngredientsNeeded(); 
+        });
+    </script>
+</body>
+</html>
